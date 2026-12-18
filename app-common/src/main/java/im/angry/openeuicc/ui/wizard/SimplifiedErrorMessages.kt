@@ -101,6 +101,7 @@ enum class SimplifiedErrorMessages(
             put("8.1.2" to "6.3", UnsupportedProfile) // EUM Certificate has expired.
             put("8.1.3" to "6.1", UnsupportedProfile) // eUICC Certificate is invalid.
             put("8.1.3" to "6.3", UnsupportedProfile) // eUICC Certificate has expired.
+            put("8.8.4" to "2.1", UnsupportedProfile) // SM-DP+ Certificate is invalid.
             put("8.2" to "1.2", UnreleasedProfile) // Profile has not yet been released.
             put("8.2.5" to "4.3", UnavailableProfile) // No eligible Profile for this eUICC/Device.
             put("8.2.6" to "3.8", MatchingIDRefused) // MatchingID (AC_Token or EventID) is refused.
